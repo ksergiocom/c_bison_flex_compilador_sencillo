@@ -1,4 +1,4 @@
-1. [https://youtu.be/pz3UgkyhgXk?si=0DyISvyZncHgYgPd&t=5651](https://youtu.be/pz3UgkyhgXk?si=0DyISvyZncHgYgPd&t=5651)
+[https://youtu.be/pz3UgkyhgXk?si=0DyISvyZncHgYgPd&t=5651](https://youtu.be/pz3UgkyhgXk?si=0DyISvyZncHgYgPd&t=5651)
 
 # Minicompilador (Flex+Bison)
 
