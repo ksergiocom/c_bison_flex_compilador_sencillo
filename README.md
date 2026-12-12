@@ -2,8 +2,6 @@
 
 1. [https://youtu.be/pz3UgkyhgXk?si=0DyISvyZncHgYgPd&t=5651](https://youtu.be/pz3UgkyhgXk?si=0DyISvyZncHgYgPd&t=5651)
 
-*¡En realidad me ha parecido un experimento muy divertida y didáctico!*
-
 # Minicompilador (Flex+Bison)
 
 Se trata de utilizar bison para obtener un compilador que traduzca un **lenguaje de alto nivel** a **código máquina** de pila abstracta
